@@ -1,4 +1,4 @@
 Welcome to the mdEditor wiki!
 
-[ ] Check
-[ ] Box?
+- [ ] Check
+- [ ] Box?
