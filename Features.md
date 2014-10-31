@@ -74,6 +74,7 @@
   * [ ] Support for offline use
   * [ ] Dynamically validate against the ADIWG JSON schema to assess for completeness/compliance.
   * [ ] Dynamic feedback about "metadata quality" based on configurable metrics
+* [ ] Map widget for defining bounding polygons  
 
 ##Web Services
 
@@ -82,5 +83,11 @@
   * [ ] Per instance configuration, point the mdEditor at *your* Contacts service.
   * [ ] Defined API for compatible webservice  
 * [ ] ITIS support  
-  * [ ] Taxonomic section ‘auto build’ from ITIS service, see [here](http://www.itis.gov/ITISWebService/jsonservice/ITISService/getFullHierarchyFromTSN?tsn=558090)
-* Tool provides feature to auto-build spatial reference/extent section of ADIWG JSON record?  A user points to an ESRI supported dataset and .prj and spatial extent are read in and written into the correct elements/structure.
+  * [ ] Support selection of ITIS taxa from list/tree/search
+  * [ ] Taxonomic section ‘auto build’ from ITIS service based on TSN selection, see [here](http://www.itis.gov/ITISWebService/jsonservice/ITISService/getFullHierarchyFromTSN?tsn=558090)
+
+##Misc
+  * [ ] Auto-build spatial reference/extent section from local or linked file
+    * [ ] GeoJSON
+    * [ ] Shapefile
+    * [ ] KML
