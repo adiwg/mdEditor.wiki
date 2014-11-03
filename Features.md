@@ -59,7 +59,9 @@
 * Layout
   * [ ] Support collapsible components, e.g. optional or more complex sections. 
   * [ ] Support highlighting of required and/or important elements.  
-  * [ ] Support for default field values where appropriate.  
+  * [ ] Support for default field values where appropriate.
+  * [ ] Ability to view all fields at once (i.e., don't have to complete one section before can see next section).
+  * [ ] Filling out the form is driven by a series of user questions.  
 * Help 
   * [ ] Support inline *tooltips* to inform users how particular elements in the mdEditor should be populated.
   * [ ] Identify mandatory fields/sections.
@@ -74,7 +76,8 @@
   * [ ] Support for offline use
   * [ ] Dynamically validate against the ADIWG JSON schema to assess for completeness/compliance.
   * [ ] Dynamic feedback about "metadata quality" based on configurable metrics
-* [ ] Map widget for defining bounding polygons  
+  * [ ] Ability to submit ISO XML to a data repository using a standard API (to be developed as part of this project).
+  * [ ] Map widget for defining bounding polygons  
 
 ##Web Services
 
