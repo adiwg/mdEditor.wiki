@@ -71,7 +71,7 @@
   * [ ] Support for user selectable configuration templates, e.g. project, data, spatial, etc.
   * [ ] Capture relationship between metadata records, i.e. project <=> data.
   * [ ] Support reuse of elements, e.g. contacts, that occur multiple times within a record
-  * [ ] Support saving/restoring application state.
+  * [ ] Support saving/restoring application state (NOTE: be able to store locally or through a repository API).
   * [ ] Guided "Metadata Wizard"
   * [ ] Support for offline use
   * [ ] Dynamically validate against the ADIWG JSON schema to assess for completeness/compliance.
