@@ -61,7 +61,7 @@
   * [ ] Support highlighting of required and/or important elements.  
   * [ ] Support for default field values where appropriate.
   * [ ] Ability to view all fields at once (i.e., don't have to complete one section before can see next section).
-  * [ ] Filling out the form is driven by a series of user questions.  
+  * [ ] Filling out the form can be driven by a series of user questions or a user can decide to only view template(s).  
 * Help 
   * [ ] Support inline *tooltips* to inform users how particular elements in the mdEditor should be populated.
   * [ ] Identify mandatory fields/sections.
