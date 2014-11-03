@@ -15,7 +15,7 @@
   * [ ] mdEditor Native JSON
 * Desired
   * [ ] ScienceBase JSON
-  * XML
+  * XML (NOTE: NKN feels strongly that this should be a requirement)
     * [ ] ISO-19115-2
     * [ ] ISO-19115-1
     * [ ] FGDC CSDGM
