@@ -80,6 +80,7 @@
   * [ ] Dynamic feedback about "metadata quality" based on configurable metrics
   * [ ] Ability to submit ISO XML to a data repository using a standard API (to be developed as part of this project).
   * [ ] Map widget for defining bounding points, lines, and polygons  
+  * [ ] Independent forms that can be operated by the user through menu picks, or be scripted in multiple ways, such as a wizard tool
 
 ##Web Services
 
