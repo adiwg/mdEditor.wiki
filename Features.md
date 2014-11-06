@@ -83,6 +83,7 @@
 ##Web Services
 
 * [ ] Support GCMD Keyword web service, implementation examples [here](http://gcmd.herokuapp.com/keyword/tree?node=e9f67a66-e9fc-435c-b720-ae32a2c3d8f5) and [here](http://gcmd.herokuapp.com/keywordlist?page=1&start=0&limit=25&sort=[{"property":"text","direction":"ASC"}]&filter=[{"property":"text","value":["ilike","ocean"]}]&callback=Ext.data.JsonP.callback4).
+* [ ] Support for other USGS hosted vocabularies. 
 * [ ] Support for Contact webservice
   * [ ] Per instance configuration, point the mdEditor at *your* Contacts service.
   * [ ] Defined API for compatible webservice  
