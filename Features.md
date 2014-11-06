@@ -25,6 +25,7 @@
 
 ###Methods
 * Required
+  * [ ] User enters metadata via a series of web forms.
   * [ ] User loads an existing metadata record (partial or complete) into the online mdEditor by from their local machine.
     * [ ] Form upload
     * [ ] Drag-n-Drop
