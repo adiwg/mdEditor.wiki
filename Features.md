@@ -69,6 +69,7 @@
   * [ ] Comprehensive user/developer guides([via GitBook?](https://www.gitbook.io/))
 * Workflow
   * [ ] Support for user selectable configuration templates, e.g. project, data, spatial, etc.
+  * [ ] Support for user specified rules templates, e.g. required fields, codelist control.
   * [ ] Capture relationship between metadata records, i.e. project <=> data.
   * [ ] Support reuse of elements, e.g. contacts, that occur multiple times within a record
   * [ ] Support saving/restoring application state (NOTE: be able to store locally or through a repository API).
