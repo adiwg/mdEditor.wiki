@@ -78,7 +78,7 @@
   * [ ] Dynamically validate against the ADIWG JSON schema to assess for completeness/compliance.
   * [ ] Dynamic feedback about "metadata quality" based on configurable metrics
   * [ ] Ability to submit ISO XML to a data repository using a standard API (to be developed as part of this project).
-  * [ ] Map widget for defining bounding polygons  
+  * [ ] Map widget for defining bounding points, lines, and polygons  
 
 ##Web Services
 
