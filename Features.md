@@ -92,6 +92,7 @@
 
 ##Misc
   * [ ] Auto-build spatial reference/extent section from local or linked file
-    * [ ] GeoJSON
+    * [ ] GeoJSON 
+    * [ ] WKT
     * [ ] Shapefile
     * [ ] KML
