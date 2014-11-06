@@ -58,7 +58,7 @@
 
 * Layout
   * [ ] Support collapsible components, e.g. optional or more complex sections. 
-  * [ ] Support highlighting of required and/or important elements.  
+  * [ ] Support highlighting of required and/or recommended elements.  
   * [ ] Support for default field values where appropriate.
   * [ ] Ability to view all fields at once (i.e., don't have to complete one section before can see next section).
   * [ ] Filling out the form can be driven by a series of user questions or a user can decide to only view template(s).  
@@ -69,7 +69,7 @@
   * [ ] Comprehensive user/developer guides([via GitBook?](https://www.gitbook.io/))
 * Workflow
   * [ ] Support for user selectable configuration templates, e.g. project, data, spatial, etc.
-  * [ ] Support for user specified rules templates, e.g. required fields, codelist control.
+  * [ ] Support for user specified rules templates, e.g. required and recommended fields, codelist control.
   * [ ] Capture relationship between metadata records, i.e. project <=> data.
   * [ ] Support reuse of elements, e.g. contacts, that occur multiple times within a record
   * [ ] Support saving/restoring application state (NOTE: be able to store locally or through a repository API).
