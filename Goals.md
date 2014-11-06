@@ -6,7 +6,7 @@ Discussions with metadata generators from Climate Science Centers (North Central
 
 * The user population that is currently unserved is the data steward/metadata support role. These users are either coordinators or students who have no ArcGIS skill or training. They also have no deep knowledge of XML or the tools supporting the NOAA tools/transforms. These users universally want a wizard approach that both explains what the input really is (context sensitive help) and limits their range of inputs based on the type of product they are documenting. 
 
-Data steward comments (population = 9):
+Data steward comments:
 * If I add a contact name in one screen, that name (person, organization) should be clickable in other screens (don't make me add the same data more than once).
 * Distribution information depends on where the data ends up. Shouldn't that be automatically filled in by the repository that takes the product?
 * Don't make me scroll through any long lists. I should start typing and the weaned-down list should appear and let me select one or many of the words from the list.
@@ -17,3 +17,4 @@ Data steward comments (population = 9):
 * Nobody sends me partially filled out metadata asking for me to do the rest. Either they do nothing or they do everything -- I get complete metadata or I get no metadata.
 * I need a way to score the metadata I get from others, to see if if is any good.
 * I have to deal with spreadsheets/CSVs, client software (R, python, dotNet, java) including models and decision support systems, web sites and web applications, images and videos, MSAccess databases, XML dumps from other databases, netcdf, geotiffs, shapefiles, map packages, and ASCII files. See ATTACHMENT E: APPROVED FORMATS FOR DATA SUBMISSION of https://nccwsc.usgs.gov/sites/default/files/sites/default/files/images/DataMgmtManual_v2.pdf. Each one has specific metadata needs and does not need other parts of the standard metadata entry. I want the wizard to work for the specific product type I am dealing with.
+* When I get metadata from PIs it is usually CSDGM/FGDC. I just need a way to convert that to ISO and then have the tool tell me what it did not deal with and what my options are.
