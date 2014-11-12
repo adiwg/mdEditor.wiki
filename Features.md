@@ -92,6 +92,7 @@
 * [ ] ITIS support  
   * [ ] Support selection of ITIS taxa from list/tree/search
   * [ ] Taxonomic section ‘auto build’ from ITIS service based on TSN selection, see [here](http://www.itis.gov/ITISWebService/jsonservice/ITISService/getFullHierarchyFromTSN?tsn=558090)
+  * [ ] Components such as organization standard use restrictions should be accessible as a service
 
 ##Misc
   * [ ] Auto-build spatial reference/extent section from local or linked file
