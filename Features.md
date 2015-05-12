@@ -6,7 +6,8 @@
 * [X] MVC-style architecture supporting reusable components
 * [X] Plugins, support custom UI components without need to edit core application
 * [ ] Support for persisting application user settings
-* [-] Support dynamic component rendering via templates(based on organization or data type)
+* [X] Support dynamic component rendering 
+  * [ ] via templates(based on organization or data type)
 
 ##Loading/Population of mdEditor  
 
