@@ -73,6 +73,7 @@
   * [ ] Support for user specified rules templates, e.g. required and recommended fields, codelist control.
   * [ ] Capture relationship between metadata records, i.e. project <=> data.
   * [ ] Support reuse of elements, e.g. contacts, that occur multiple times within a record
+    * [ ] Support pre-defined distributors[schema>metadata>distributionInfo](http://www.adiwg.org/mdTools/#viewer-page?v=2-2)
   * [ ] Support saving/restoring application state (NOTE: be able to store locally or through a repository API).
   * [ ] Guided "Metadata Wizard"
   * [ ] Support for offline use
