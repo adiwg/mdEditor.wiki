@@ -52,6 +52,9 @@
 ###Methods
 * Required
   * [ ] User save/exports a stand-alone metadata file to their local system.
+  * [ ] Back-up configuration to local system.
+  * [ ] Export contacts to local file system.
+  * [ ] Export "data package"(metadata, contacts, configuration) to local file system. 
 * Desired
   * [ ] User save/exports a stand-alone metadata file via an external webservice.
 
@@ -73,7 +76,8 @@
   * [ ] Support for user specified rules templates, e.g. required and recommended fields, codelist control.
   * [ ] Capture relationship between metadata records, i.e. project <=> data.
   * [ ] Support reuse of elements, e.g. contacts, that occur multiple times within a record
-    * [ ] Support pre-defined distributors[schema>metadata>distributionInfo](http://www.adiwg.org/mdTools/#viewer-page?v=2-2)
+    * [ ] Support pre-defined distributors[schema>metadata>distributionInfo] (http://www.adiwg.org/mdTools/#viewer-page?v=2-2)
+    * [ ] Support re-usable contacts in localstorage.
   * [ ] Support saving/restoring application state (NOTE: be able to store locally or through a repository API).
   * [ ] Guided "Metadata Wizard"
   * [ ] Support for offline use
