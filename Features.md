@@ -1,11 +1,12 @@
 #List of Features
 
 ##Developer Support
-* [ ] Support for application branding
-* [ ] Global, customizable theme support
-* [ ] MVC-style architecture supporting reusable components
-* [ ] Plugins, support custom UI components without need to edit core application
-* [ ] Support application configuration via JSON(YAML??) file
+* [X] Support for application branding via CSS, editing of Ember template
+* [X] Global, customizable theme support via Bootstrap CSS
+* [X] MVC-style architecture supporting reusable components
+* [X] Plugins, support custom UI components without need to edit core application
+* [ ] Support for persisting application user settings
+* [-] Support dynamic component rendering via templates(based on organization or data type)
 
 ##Loading/Population of mdEditor  
 
