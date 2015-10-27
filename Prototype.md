@@ -1,4 +1,6 @@
-[Live preview of layout](http://arcticlcc.github.io/mdeditor-layout/)
+[Live preview of layout (updated)](http://arcticlcc.github.io/mdeditor-layout/)
+
+[Working Prototype (older)](http://arcticlcc.github.io/mdeditor-proto/)
 
 ***
 
