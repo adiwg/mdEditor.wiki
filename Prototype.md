@@ -1,3 +1,5 @@
+[Current Development Version](http://www.adiwg.org/mdEditor)
+
 [Live preview of layout (updated)](http://arcticlcc.github.io/mdeditor-layout/)
 
 [Working Prototype (older)](http://arcticlcc.github.io/mdeditor-proto/)
