@@ -12,5 +12,5 @@ Calendar: <a target="_blank" href="https://calendar.google.com/calendar/ical/arc
 
 Send an e-mail to the following addresses to join a group:
 
-* Join the Stakeholder Group [mdeditor-info@adiwg.org](mailto:mdeditor-info@adiwg.org) to stay informed about progress and help by providing feedback.
-* Join the development group[mdeditor-dev@adiwg.org](mailto:mdeditor-dev@adiwg.org) to participate in technical discussions about development.
+* _Stakeholder_ group, [mdeditor-info@adiwg.org](mailto:mdeditor-info@adiwg.org), to stay informed about progress and help by providing feedback.
+* *Development* group, [mdeditor-dev@adiwg.org](mailto:mdeditor-dev@adiwg.org), to participate in technical discussions about development.
