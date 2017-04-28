@@ -5,7 +5,7 @@
 * [X] Global, customizable theme support via Bootstrap CSS
 * [X] MVC-style architecture supporting reusable components
 * [X] Plugins, support custom UI components without need to edit core application
-* [ ] Support for persisting application user settings
+* [ ] Support for persisting application user settings _(Yes for Auto Save)_
 * [X] Support dynamic component rendering 
   * [ ] via templates(based on organization or data type)
 
