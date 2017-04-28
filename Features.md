@@ -13,7 +13,7 @@
 
 ###Formats
 * Required
-  * [ ] ADIWG JSON
+  * [X] ADIWG JSON
   * [ ] mdEditor Native JSON
 * Desired
   * [ ] ScienceBase JSON
