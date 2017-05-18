@@ -16,4 +16,4 @@ Send an e-mail to the following addresses to join a group:
 * _Stakeholder_ group, [mdeditor-info@adiwg.org](mailto:mdeditor-info@adiwg.org), to stay informed about progress and help by providing feedback.
 * *Development* group, [mdeditor-dev@adiwg.org](mailto:mdeditor-dev@adiwg.org), to participate in technical discussions about development.
 
-Go to the [Google Docs](http://goo.gl/15bxxG) folder for presentations, diagrams, and other documentation.
+<!--Go to the [Google Docs](http://goo.gl/15bxxG) folder for presentations, diagrams, and other documentation.-->
