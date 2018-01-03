@@ -5,3 +5,6 @@
 [Metadata Toolkit Poster, 2017-05-01](https://drive.google.com/open?id=0B-GA2ZcgiCDhbTZMQjJYb3FxQWM)
 
 [CDI Metadata Toolkit Poster, 2017-05-05](https://drive.google.com/open?id=0B-GA2ZcgiCDhWGZKN2tHVk1IekU)
+
+[Arctic Change 2017 Metadata Toolkit Poster, 2017-12-01](https://docs.google.com/drawings/d/12oUGsOrem4lbJlfJoEFhOSDtNJ5XbH1AeIOYsSGWt1Y/edit?usp=sharing)
+
