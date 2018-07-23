@@ -1,4 +1,4 @@
-[Current Development Version](http://www.adiwg.org/mdEditor)
+[Current Development Version](http://go.mdeditor.org)
 
 [Live preview of layout (updated)](http://arcticlcc.github.io/mdeditor-layout/)
 
