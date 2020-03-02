@@ -8,4 +8,4 @@
 
 [Arctic Change 2017 Metadata Toolkit Poster, 2017-12-01](https://docs.google.com/drawings/d/12oUGsOrem4lbJlfJoEFhOSDtNJ5XbH1AeIOYsSGWt1Y/edit?usp=sharing)
 
-[mdEditor Intro](https://docs.google.com/presentation/d/e/2PACX-1vQvAO8WrlLi4HMoKBmrnBLQzrxQsHayUXmBeRkE5o5Bv6Z01r5mvcf9SnV9g7mc2YkcSrlWN7cTofzA/pub?start=false&loop=false&delayms=3000)
+[mdEditor Intro, 2020-03](https://docs.google.com/presentation/d/e/2PACX-1vQvAO8WrlLi4HMoKBmrnBLQzrxQsHayUXmBeRkE5o5Bv6Z01r5mvcf9SnV9g7mc2YkcSrlWN7cTofzA/pub?start=false&loop=false&delayms=3000)
