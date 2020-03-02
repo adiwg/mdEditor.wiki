@@ -10,7 +10,7 @@ Welcome to the **mdEditor** wiki!!
 
 ## Participate
 
-### Mailing Lists: https://sourceforge.net/p/mdtoolkit/mailman/
+Mailing Lists: https://sourceforge.net/p/mdtoolkit/mailman/
 
 <!-- Calendar: <a target="_blank" href="https://calendar.google.com/calendar/ical/arcticlcc.org_oonhtq04g9pbuecj21oqn7ogvk%40group.calendar.google.com/public/basic.ics"><img src="https://calendar.google.com/calendar/b/2/images/ical.gif"></a> <a target="_blank" href="https://calendar.google.com/calendar/embed?src=arcticlcc.org_oonhtq04g9pbuecj21oqn7ogvk%40group.calendar.google.com&amp;ctz=America/Anchorage"><img src="https://calendar.google.com/calendar/b/2/images/html.gif"></a>
 
