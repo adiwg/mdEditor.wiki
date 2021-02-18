@@ -1,10 +1,10 @@
 Welcome to the **mdEditor** wiki!!
 
+* [FAQ's](https://github.com/adiwg/mdEditor/wiki/faq)
 * [Features List](https://github.com/adiwg/mdEditor/wiki/Features)
 * [Preview Prototype](https://github.com/adiwg/mdEditor/wiki/Prototype)
 * [mdEditor Documentation](https://guide.mdeditor.org)
 * [Presentations](https://github.com/adiwg/mdEditor/wiki/Presentations)
-* [FAQ](https://github.com/adiwg/mdEditor/wiki/faq)
 
 
 ***
