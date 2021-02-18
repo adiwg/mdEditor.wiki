@@ -4,6 +4,7 @@ Welcome to the **mdEditor** wiki!!
 * [Preview Prototype](https://github.com/adiwg/mdEditor/wiki/Prototype)
 * [mdEditor Documentation](https://guide.mdeditor.org)
 * [Presentations](https://github.com/adiwg/mdEditor/wiki/Presentations)
+* [FAQ](https://github.com/adiwg/mdEditor/wiki/faq)
 
 
 ***
