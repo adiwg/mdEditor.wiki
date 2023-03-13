@@ -11,14 +11,18 @@ Welcome to the **mdEditor** wiki!!
 
 ## Participate
 
-Mailing Lists: https://sourceforge.net/p/mdtoolkit/mailman/
+Announcements regarding mdEditor updates and new features are posted to the "[mdEditor-announce](https://groups.google.com/g/mdeditor-announce)" group.
+  To receive notifications of new postings, you can sign up to join the email list in one of two ways:
 
-<!-- Calendar: <a target="_blank" href="https://calendar.google.com/calendar/ical/arcticlcc.org_oonhtq04g9pbuecj21oqn7ogvk%40group.calendar.google.com/public/basic.ics"><img src="https://calendar.google.com/calendar/b/2/images/ical.gif"></a> <a target="_blank" href="https://calendar.google.com/calendar/embed?src=arcticlcc.org_oonhtq04g9pbuecj21oqn7ogvk%40group.calendar.google.com&amp;ctz=America/Anchorage"><img src="https://calendar.google.com/calendar/b/2/images/html.gif"></a>
+### 1) Use or create a Google account:
 
-Send an e-mail to the following addresses to join a group:
+  - Go to the [mdEditor-announce](https://groups.google.com/g/mdeditor-announce) group.
+  - Click the "**Sign in**" button.
+  - Enter your Google account information on the sign in page or select the "**Create account**" link.
 
-* _Stakeholder_ group, [mdeditor-info@adiwg.org](mailto:mdeditor-info@adiwg.org), to stay informed about progress and help by providing feedback.
-* *Development* group, [mdeditor-dev@adiwg.org](mailto:mdeditor-dev@adiwg.org), to participate in technical discussions about development.
--->
+### 2) If you prefer not to use a Google account:
+
+Send an email to "[inquiry@mdeditor.org](mailto:inquiry@mdeditor.org?subject=join)" with the text "**join**" in the subject line. You will be administratively added to the mdeditor-announce distribution list.
+
 
 <!--Go to the [Google Docs](http://goo.gl/15bxxG) folder for presentations, diagrams, and other documentation.-->
